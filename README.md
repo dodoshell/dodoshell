@@ -46,13 +46,13 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [floci-io/floci-az#649](https://github.com/floci-io/floci-az/pull/649): a plain Container Apps secret no longer keeps an empty `keyVaultUrl` (merged)
 - [doobidoo/mcp-memory-service#1932](https://github.com/doobidoo/mcp-memory-service/pull/1932): the startup dependency check accepts the ONNX backend instead of reporting PyTorch as missing (merged)
 - [LearningCircuit/local-deep-research#8511](https://github.com/LearningCircuit/local-deep-research/pull/8511): a blocked SearXNG URL is warned about once per research instead of at every step (merged)
-- [LearningCircuit/local-deep-research#8532](https://github.com/LearningCircuit/local-deep-research/pull/8532): the SearXNG warning dedup documents and tests what happens after 256 blocked URLs
-- [pmd/pmd#7312](https://github.com/pmd/pmd/pull/7312): `UnusedAssignment` no longer flags the increment in a do-while condition
+- [LearningCircuit/local-deep-research#8532](https://github.com/LearningCircuit/local-deep-research/pull/8532): the SearXNG warning dedup documents and tests what happens after 256 blocked URLs (merged)
+- [pmd/pmd#7312](https://github.com/pmd/pmd/pull/7312): `UnusedAssignment` no longer flags the increment in a do-while condition (merged)
 - [Pari030/get-ip-by-anydesk#4](https://github.com/Pari030/get-ip-by-anydesk/pull/4): the script runs on Linux too and skips every private address range
 - [KaotoIO/kaoto#4417](https://github.com/KaotoIO/kaoto/pull/4417): the properties count badge is an inline element, so it no longer nests a `<div>` inside a `<p>` (merged)
 - [ArcadeData/arcadedb#11515](https://github.com/ArcadeData/arcadedb/pull/11515): `CREATE EDGE` renders `UNIDIRECTIONAL` after its `SET`/`CONTENT` body, in the order the parser accepts (merged)
 - [LearningCircuit/local-deep-research#8567](https://github.com/LearningCircuit/local-deep-research/pull/8567): a research that finishes just as Cancel is pressed stays completed instead of being marked suspended (merged)
-- [pmd/pmd#7330](https://github.com/pmd/pmd/pull/7330): `InsecureCryptoIv` and `HardCodedCryptoKey` catch a hard-coded key or IV passed as `this.field`
+- [pmd/pmd#7330](https://github.com/pmd/pmd/pull/7330): `InsecureCryptoIv` and `HardCodedCryptoKey` catch a hard-coded key or IV passed as `this.field` (merged)
 - [equinor/ert#14968](https://github.com/equinor/ert/pull/14968): the storage server shuts down right away instead of waiting out a TLS timeout (merged)
 - [open-constructs/cdk-terrain#609](https://github.com/open-constructs/cdk-terrain/pull/609): a bundled asset whose hash is unchanged reuses its artifact instead of rebuilding on every synth (merged)
 - [open-constructs/cdk-terrain-docs#41](https://github.com/open-constructs/cdk-terrain-docs/pull/41): the assets page explains when a bundled asset is rebuilt and how to force a rebuild (merged)
@@ -66,5 +66,5 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [doobidoo/mcp-memory-service#2043](https://github.com/doobidoo/mcp-memory-service/pull/2043): the dashboard reports a finished or failed scheduled consolidation on its status island (merged)
 - [Cotal-AI/Cotal#7113](https://github.com/Cotal-AI/Cotal/pull/7113): `cotal doctor auth --fix` says there is nothing to repair in an open space's root instead of refusing (merged)
 - [rollerderby/scoreboard#1033](https://github.com/rollerderby/scoreboard/pull/1033): undoing a timeout brings back the 5 second warning before the next jam (merged)
-- [LearningCircuit/local-deep-research#8825](https://github.com/LearningCircuit/local-deep-research/pull/8825): a boolean setting set to "disabled" or to an unknown word follows the default instead of turning on
+- [LearningCircuit/local-deep-research#8825](https://github.com/LearningCircuit/local-deep-research/pull/8825): a boolean setting set to "disabled" or to an unknown word follows the default instead of turning on (merged)
 - [EvoScientist/EvoScientist#861](https://github.com/EvoScientist/EvoScientist/pull/861): Ctrl+C stops the deploy server even when deploy's output is piped to a program that has exited (merged)
