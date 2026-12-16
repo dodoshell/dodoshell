@@ -70,3 +70,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [EvoScientist/EvoScientist#861](https://github.com/EvoScientist/EvoScientist/pull/861): Ctrl+C stops the deploy server even when deploy's output is piped to a program that has exited (merged)
 - [open-constructs/cdk-terrain#636](https://github.com/open-constructs/cdk-terrain/pull/636): bindings for a list of lists or a map of lists of objects compile (merged)
 - [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return`
+- [LearningCircuit/local-deep-research#11055](https://github.com/LearningCircuit/local-deep-research/pull/11055): a source URL with a backslash in its host part is no longer grouped under a different host
