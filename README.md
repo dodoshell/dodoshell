@@ -76,3 +76,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [floci-io/floci-az#1006](https://github.com/floci-io/floci-az/pull/1006): AKS clusters keep and return `disableLocalAccounts`, `aadProfile` and `nodeProvisioningProfile`
 - [repowise-dev/repowise#7449](https://github.com/repowise-dev/repowise/pull/7449): a mirror folder URL with a query string gets the web bundle name in its path, not after the query
 - [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query
+- [repowise-dev/repowise#7458](https://github.com/repowise-dev/repowise/pull/7458): test classification reads pytest 9's `pytest.toml`, `.pytest.toml` and `[tool.pytest]`
