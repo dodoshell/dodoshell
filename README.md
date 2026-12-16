@@ -69,3 +69,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#8825](https://github.com/LearningCircuit/local-deep-research/pull/8825): a boolean setting set to "disabled" or to an unknown word follows the default instead of turning on (merged)
 - [EvoScientist/EvoScientist#861](https://github.com/EvoScientist/EvoScientist/pull/861): Ctrl+C stops the deploy server even when deploy's output is piped to a program that has exited (merged)
 - [open-constructs/cdk-terrain#636](https://github.com/open-constructs/cdk-terrain/pull/636): bindings for a list of lists or a map of lists of objects compile (merged)
+- [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return`
