@@ -78,3 +78,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query
 - [repowise-dev/repowise#7458](https://github.com/repowise-dev/repowise/pull/7458): test classification reads pytest 9's `pytest.toml`, `.pytest.toml` and `[tool.pytest]`
 - [ModelTC/LightLLM#1872](https://github.com/ModelTC/LightLLM/pull/1872): a disk offload batch that doesn't fit the CPU cache's queue is skipped instead of half-written with its pages left pinned
+- [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element
