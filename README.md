@@ -81,3 +81,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element
 - [DIGI-UW/OpenELIS-Global-2#5564](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5564): a Rolling Window QC control lot keeps the window size it was saved with instead of falling back to 20
 - [open-constructs/cdk-terrain#675](https://github.com/open-constructs/cdk-terrain/pull/675): after `convert`, the CLI goes back to the log level it started with, including debug when logging to a file
+- [chocoteam/choco-solver#1318](https://github.com/chocoteam/choco-solver/pull/1318): `cumulative` keeps the solutions where a task can last zero time
