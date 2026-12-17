@@ -79,3 +79,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [repowise-dev/repowise#7458](https://github.com/repowise-dev/repowise/pull/7458): test classification reads pytest 9's `pytest.toml`, `.pytest.toml` and `[tool.pytest]`
 - [ModelTC/LightLLM#1872](https://github.com/ModelTC/LightLLM/pull/1872): a disk offload batch that doesn't fit the CPU cache's queue is skipped instead of half-written with its pages left pinned
 - [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element
+- [DIGI-UW/OpenELIS-Global-2#5564](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5564): a Rolling Window QC control lot keeps the window size it was saved with instead of falling back to 20
