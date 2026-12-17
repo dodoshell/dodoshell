@@ -72,7 +72,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return`
 - [LearningCircuit/local-deep-research#11055](https://github.com/LearningCircuit/local-deep-research/pull/11055): a source URL with a backslash in its host part is no longer grouped under a different host
 - [open-constructs/cdk-terrain#671](https://github.com/open-constructs/cdk-terrain/pull/671): with no terraform installed, the CLI no longer prints error noise and an install link before the real error
-- [mliebelt/pgn-viewer#827](https://github.com/mliebelt/pgn-viewer/pull/827): the published package includes the TypeScript declarations it points to
+- [mliebelt/pgn-viewer#827](https://github.com/mliebelt/pgn-viewer/pull/827): the published package includes the TypeScript declarations it points to (merged)
 - [floci-io/floci-az#1006](https://github.com/floci-io/floci-az/pull/1006): AKS clusters keep and return `disableLocalAccounts`, `aadProfile` and `nodeProvisioningProfile` (merged)
 - [repowise-dev/repowise#7449](https://github.com/repowise-dev/repowise/pull/7449): a mirror folder URL with a query string gets the web bundle name in its path, not after the query
 - [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query
