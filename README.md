@@ -78,7 +78,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query
 - [repowise-dev/repowise#7458](https://github.com/repowise-dev/repowise/pull/7458): test classification reads pytest 9's `pytest.toml`, `.pytest.toml` and `[tool.pytest]` (merged)
 - [ModelTC/LightLLM#1872](https://github.com/ModelTC/LightLLM/pull/1872): a disk offload batch that doesn't fit the CPU cache's queue is skipped instead of half-written with its pages left pinned
-- [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element
+- [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element (merged)
 - [DIGI-UW/OpenELIS-Global-2#5564](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5564): a Rolling Window QC control lot keeps the window size it was saved with instead of falling back to 20
 - [open-constructs/cdk-terrain#675](https://github.com/open-constructs/cdk-terrain/pull/675): after `convert`, the CLI goes back to the log level it started with, including debug when logging to a file
 - [chocoteam/choco-solver#1318](https://github.com/chocoteam/choco-solver/pull/1318): `cumulative` keeps the solutions where a task can last zero time
