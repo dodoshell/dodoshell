@@ -88,3 +88,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [unovue/reka-ui#3652](https://github.com/unovue/reka-ui/pull/3652): the date range picker stays on the month where the end date was picked
 - [bootstrap-vue-next/bootstrap-vue-next#3404](https://github.com/bootstrap-vue-next/bootstrap-vue-next/pull/3404): `BAlert` and `BToast` stay visible with VueUse 15 instead of hiding themselves right away
 - [apache/nullaway#2267](https://github.com/apache/nullaway/pull/2267): a null check on an element of a final array is no longer trusted inside a lambda or anonymous class
+- [workadventure/workadventure#7273](https://github.com/workadventure/workadventure/pull/7273): in the map editor, a colliding object can be placed over a meeting or desk area
