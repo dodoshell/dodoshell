@@ -85,3 +85,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [ludo-technologies/pyscn#906](https://github.com/ludo-technologies/pyscn/pull/906): layer violations and import cycles report the file and line of their import
 - [unicef/adt-studio#1390](https://github.com/unicef/adt-studio/pull/1390): image upload refusals are shown in the interface language instead of always in English
 - [eXist-db/exist#7188](https://github.com/eXist-db/exist/pull/7188): a path step that lists several expressions returns the nodes of a stored document in document order
+- [unovue/reka-ui#3652](https://github.com/unovue/reka-ui/pull/3652): the date range picker stays on the month where the end date was picked
