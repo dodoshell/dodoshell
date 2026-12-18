@@ -69,7 +69,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#8825](https://github.com/LearningCircuit/local-deep-research/pull/8825): a boolean setting set to "disabled" or to an unknown word follows the default instead of turning on (merged)
 - [EvoScientist/EvoScientist#861](https://github.com/EvoScientist/EvoScientist/pull/861): Ctrl+C stops the deploy server even when deploy's output is piped to a program that has exited (merged)
 - [open-constructs/cdk-terrain#636](https://github.com/open-constructs/cdk-terrain/pull/636): bindings for a list of lists or a map of lists of objects compile (merged)
-- [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return`
+- [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return` (merged)
 - [LearningCircuit/local-deep-research#11055](https://github.com/LearningCircuit/local-deep-research/pull/11055): a source URL with a backslash in its host part is no longer grouped under a different host
 - [open-constructs/cdk-terrain#671](https://github.com/open-constructs/cdk-terrain/pull/671): with no terraform installed, the CLI no longer prints error noise and an install link before the real error
 - [mliebelt/pgn-viewer#827](https://github.com/mliebelt/pgn-viewer/pull/827): the published package includes the TypeScript declarations it points to (merged)
@@ -83,7 +83,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [open-constructs/cdk-terrain#675](https://github.com/open-constructs/cdk-terrain/pull/675): after `convert`, the CLI goes back to the log level it started with, including debug when logging to a file
 - [chocoteam/choco-solver#1318](https://github.com/chocoteam/choco-solver/pull/1318): `cumulative` keeps the solutions where a task can last zero time
 - [ludo-technologies/pyscn#906](https://github.com/ludo-technologies/pyscn/pull/906): layer violations and import cycles report the file and line of their import
-- [unicef/adt-studio#1390](https://github.com/unicef/adt-studio/pull/1390): image upload refusals are shown in the interface language instead of always in English
+- [unicef/adt-studio#1390](https://github.com/unicef/adt-studio/pull/1390): image upload refusals are shown in the interface language instead of always in English (merged)
 - [eXist-db/exist#7188](https://github.com/eXist-db/exist/pull/7188): a path step that lists several expressions returns the nodes of a stored document in document order
 - [unovue/reka-ui#3652](https://github.com/unovue/reka-ui/pull/3652): the date range picker stays on the month where the end date was picked
 - [bootstrap-vue-next/bootstrap-vue-next#3404](https://github.com/bootstrap-vue-next/bootstrap-vue-next/pull/3404): `BAlert` and `BToast` stay visible with VueUse 15 instead of hiding themselves right away
