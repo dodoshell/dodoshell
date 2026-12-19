@@ -94,3 +94,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [docling-project/docling#6041](https://github.com/docling-project/docling/pull/6041): Excel percentages are rounded the same way at any decimal precision
 - [ioBroker/ioBroker.admin#3826](https://github.com/ioBroker/ioBroker.admin/pull/3826): admin no longer crashes when an answer arrives for a closed tab (merged)
 - [eXist-db/exist#7193](https://github.com/eXist-db/exist/pull/7193): a simple map in a predicate selects the right nodes on stored documents
+- [sirkirby/unifi-mcp#1324](https://github.com/sirkirby/unifi-mcp/pull/1324): the Protect server connects even when an Intercom Viewer reports a malformed anonymous device id
