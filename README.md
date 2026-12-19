@@ -75,7 +75,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [mliebelt/pgn-viewer#827](https://github.com/mliebelt/pgn-viewer/pull/827): the published package includes the TypeScript declarations it points to (merged)
 - [floci-io/floci-az#1006](https://github.com/floci-io/floci-az/pull/1006): AKS clusters keep and return `disableLocalAccounts`, `aadProfile` and `nodeProvisioningProfile` (merged)
 - [repowise-dev/repowise#7449](https://github.com/repowise-dev/repowise/pull/7449): a mirror folder URL with a query string gets the web bundle name in its path, not after the query (merged)
-- [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query
+- [LearningCircuit/local-deep-research#11062](https://github.com/LearningCircuit/local-deep-research/pull/11062): a failed source save logs only the scheme and host of its URL, not tokens in the path or query (merged)
 - [repowise-dev/repowise#7458](https://github.com/repowise-dev/repowise/pull/7458): test classification reads pytest 9's `pytest.toml`, `.pytest.toml` and `[tool.pytest]` (merged)
 - [ModelTC/LightLLM#1872](https://github.com/ModelTC/LightLLM/pull/1872): a disk offload batch that doesn't fit the CPU cache's queue is skipped instead of half-written with its pages left pinned
 - [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element (merged)
