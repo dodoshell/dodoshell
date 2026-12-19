@@ -71,7 +71,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [open-constructs/cdk-terrain#636](https://github.com/open-constructs/cdk-terrain/pull/636): bindings for a list of lists or a map of lists of objects compile (merged)
 - [ludo-technologies/pyscn#905](https://github.com/ludo-technologies/pyscn/pull/905): the expression after `yield from` counts toward complexity and LCOM4 like the one after `return` (merged)
 - [LearningCircuit/local-deep-research#11055](https://github.com/LearningCircuit/local-deep-research/pull/11055): a source URL with a backslash in its host part is no longer grouped under a different host
-- [open-constructs/cdk-terrain#671](https://github.com/open-constructs/cdk-terrain/pull/671): with no terraform installed, the CLI no longer prints error noise and an install link before the real error
+- [open-constructs/cdk-terrain#671](https://github.com/open-constructs/cdk-terrain/pull/671): with no terraform installed, the CLI no longer prints error noise and an install link before the real error (merged)
 - [mliebelt/pgn-viewer#827](https://github.com/mliebelt/pgn-viewer/pull/827): the published package includes the TypeScript declarations it points to (merged)
 - [floci-io/floci-az#1006](https://github.com/floci-io/floci-az/pull/1006): AKS clusters keep and return `disableLocalAccounts`, `aadProfile` and `nodeProvisioningProfile` (merged)
 - [repowise-dev/repowise#7449](https://github.com/repowise-dev/repowise/pull/7449): a mirror folder URL with a query string gets the web bundle name in its path, not after the query (merged)
@@ -80,7 +80,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [ModelTC/LightLLM#1872](https://github.com/ModelTC/LightLLM/pull/1872): a disk offload batch that doesn't fit the CPU cache's queue is skipped instead of half-written with its pages left pinned
 - [eXist-db/exist#7185](https://github.com/eXist-db/exist/pull/7185): a union of elements and attributes of a constructed document comes back in document order, each attribute after its element (merged)
 - [DIGI-UW/OpenELIS-Global-2#5564](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5564): a Rolling Window QC control lot keeps the window size it was saved with instead of falling back to 20
-- [open-constructs/cdk-terrain#675](https://github.com/open-constructs/cdk-terrain/pull/675): after `convert`, the CLI goes back to the log level it started with, including debug when logging to a file
+- [open-constructs/cdk-terrain#675](https://github.com/open-constructs/cdk-terrain/pull/675): after `convert`, the CLI goes back to the log level it started with, including debug when logging to a file (merged)
 - [chocoteam/choco-solver#1318](https://github.com/chocoteam/choco-solver/pull/1318): `cumulative` keeps the solutions where a task can last zero time
 - [ludo-technologies/pyscn#906](https://github.com/ludo-technologies/pyscn/pull/906): layer violations and import cycles report the file and line of their import
 - [unicef/adt-studio#1390](https://github.com/unicef/adt-studio/pull/1390): image upload refusals are shown in the interface language instead of always in English (merged)
