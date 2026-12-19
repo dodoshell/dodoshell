@@ -86,7 +86,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [unicef/adt-studio#1390](https://github.com/unicef/adt-studio/pull/1390): image upload refusals are shown in the interface language instead of always in English (merged)
 - [eXist-db/exist#7188](https://github.com/eXist-db/exist/pull/7188): a path step that lists several expressions returns the nodes of a stored document in document order
 - [unovue/reka-ui#3652](https://github.com/unovue/reka-ui/pull/3652): the date range picker stays on the month where the end date was picked
-- [bootstrap-vue-next/bootstrap-vue-next#3404](https://github.com/bootstrap-vue-next/bootstrap-vue-next/pull/3404): `BAlert` and `BToast` stay visible with VueUse 15 instead of hiding themselves right away
+- [bootstrap-vue-next/bootstrap-vue-next#3404](https://github.com/bootstrap-vue-next/bootstrap-vue-next/pull/3404): `BAlert` and `BToast` stay visible with VueUse 15 instead of hiding themselves right away (merged)
 - [apache/nullaway#2267](https://github.com/apache/nullaway/pull/2267): a null check on an element of a final array is no longer trusted inside a lambda or anonymous class
 - [workadventure/workadventure#7273](https://github.com/workadventure/workadventure/pull/7273): in the map editor, a colliding object can be placed over a meeting or desk area
 - [DSheirer/sdrtrunk#3025](https://github.com/DSheirer/sdrtrunk/pull/3025): the NXDN channel editor saves the talker alias encoding
