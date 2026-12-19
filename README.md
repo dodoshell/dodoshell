@@ -92,5 +92,5 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [DSheirer/sdrtrunk#3025](https://github.com/DSheirer/sdrtrunk/pull/3025): the NXDN channel editor saves the talker alias encoding
 - [unicef/adt-studio#1391](https://github.com/unicef/adt-studio/pull/1391): image uploads read the real JPEG and PNG size, and refuse a file whose size can't be read
 - [docling-project/docling#6041](https://github.com/docling-project/docling/pull/6041): Excel percentages are rounded the same way at any decimal precision
-- [ioBroker/ioBroker.admin#3826](https://github.com/ioBroker/ioBroker.admin/pull/3826): admin no longer crashes when an answer arrives for a closed tab
+- [ioBroker/ioBroker.admin#3826](https://github.com/ioBroker/ioBroker.admin/pull/3826): admin no longer crashes when an answer arrives for a closed tab (merged)
 - [eXist-db/exist#7193](https://github.com/eXist-db/exist/pull/7193): a simple map in a predicate selects the right nodes on stored documents
