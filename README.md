@@ -96,6 +96,6 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [eXist-db/exist#7193](https://github.com/eXist-db/exist/pull/7193): a simple map in a predicate selects the right nodes on stored documents
 - [sirkirby/unifi-mcp#1324](https://github.com/sirkirby/unifi-mcp/pull/1324): the Protect server connects even when an Intercom Viewer reports a malformed anonymous device id
 - [DSheirer/sdrtrunk#3033](https://github.com/DSheirer/sdrtrunk/pull/3033): the web server's Aliases tab says Category instead of Group, like the desktop app
-- [workadventure/workadventure#7278](https://github.com/workadventure/workadventure/pull/7278): leaving a megaphone area before its space is joined no longer leaves the speaker or listener role on
-- [LearningCircuit/local-deep-research#11407](https://github.com/LearningCircuit/local-deep-research/pull/11407): the SBOM workflow no longer stops on published releases trying to upload release assets
+- [workadventure/workadventure#7278](https://github.com/workadventure/workadventure/pull/7278): leaving a megaphone area before its space is joined no longer leaves the speaker or listener role on (merged)
+- [LearningCircuit/local-deep-research#11407](https://github.com/LearningCircuit/local-deep-research/pull/11407): the SBOM workflow no longer stops on published releases trying to upload release assets (merged)
 - [unicef/adt-studio#1392](https://github.com/unicef/adt-studio/pull/1392): each Speech review chip names its output, so audio and word timings no longer both read "Needs review"
