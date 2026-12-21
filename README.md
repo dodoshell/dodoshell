@@ -100,3 +100,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#11407](https://github.com/LearningCircuit/local-deep-research/pull/11407): the SBOM workflow no longer stops on published releases trying to upload release assets (merged)
 - [unicef/adt-studio#1392](https://github.com/unicef/adt-studio/pull/1392): each Speech review chip names its output, so audio and word timings no longer both read "Needs review"
 - [apache/maven-surefire#3689](https://github.com/apache/maven-surefire/pull/3689): tests running on an older JDK than Maven resolve the module path for their own Java version, so multi-release dependencies stay on it
+- [econ-ark/HARK#1950](https://github.com/econ-ark/HARK/pull/1950): `MarkovProcess` draws all agents' next states in one batch, about 30 times faster, with the same random numbers as before
