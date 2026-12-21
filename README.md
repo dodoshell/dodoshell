@@ -102,3 +102,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [apache/maven-surefire#3689](https://github.com/apache/maven-surefire/pull/3689): tests running on an older JDK than Maven resolve the module path for their own Java version, so multi-release dependencies stay on it
 - [econ-ark/HARK#1950](https://github.com/econ-ark/HARK/pull/1950): `MarkovProcess` draws all agents' next states in one batch, about 30 times faster, with the same random numbers as before
 - [kubevela/kubevela#8093](https://github.com/kubevela/kubevela/pull/8093): the last-applied size check counts the timestamp as written, so objects just under the annotation limit keep their record
+- [repowise-dev/repowise#7870](https://github.com/repowise-dev/repowise/pull/7870): a Kotlin import of a name declared in several files lets the receiver pick the right extension, so the call gets its edge
