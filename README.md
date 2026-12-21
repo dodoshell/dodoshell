@@ -99,3 +99,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [workadventure/workadventure#7278](https://github.com/workadventure/workadventure/pull/7278): leaving a megaphone area before its space is joined no longer leaves the speaker or listener role on (merged)
 - [LearningCircuit/local-deep-research#11407](https://github.com/LearningCircuit/local-deep-research/pull/11407): the SBOM workflow no longer stops on published releases trying to upload release assets (merged)
 - [unicef/adt-studio#1392](https://github.com/unicef/adt-studio/pull/1392): each Speech review chip names its output, so audio and word timings no longer both read "Needs review"
+- [apache/maven-surefire#3689](https://github.com/apache/maven-surefire/pull/3689): tests running on an older JDK than Maven resolve the module path for their own Java version, so multi-release dependencies stay on it
