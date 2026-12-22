@@ -103,3 +103,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [econ-ark/HARK#1950](https://github.com/econ-ark/HARK/pull/1950): `MarkovProcess` draws all agents' next states in one batch, about 30 times faster, with the same random numbers as before
 - [kubevela/kubevela#8093](https://github.com/kubevela/kubevela/pull/8093): the last-applied size check counts the timestamp as written, so objects just under the annotation limit keep their record
 - [repowise-dev/repowise#7870](https://github.com/repowise-dev/repowise/pull/7870): a Kotlin import of a name declared in several files lets the receiver pick the right extension, so the call gets its edge
+- [neilotoole/sq#2111](https://github.com/neilotoole/sq/pull/2111): a percent-escaped Databricks host keeps its escaping when sq rewrites the location, so reading it back gives the same host
