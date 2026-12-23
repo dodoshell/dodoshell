@@ -1,6 +1,6 @@
 I fix the bugs that are hard to see, in code I didn't write.
 
-<!-- stats:start -->**64** pull requests merged in **27** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
+<!-- stats:start -->**71** pull requests merged in **31** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
 
 **Apache Maven.** In a multi-module build, a dependency whose version came from an imported BOM sometimes lost the record of where that version was declared, depending on which folder the build started from. A build extension imported the same BOM first, without location tracking, and Maven cached that copy for the whole session. Builds that track locations now get a cache entry of their own. [#13988](https://github.com/apache/maven/pull/13988)
 
@@ -12,9 +12,9 @@ I also build products end to end: [Poltrona](https://poltrona.app), salon bookin
 
 #### Latest merged
 <!-- latest:start -->
-- 2026-12-20 · **sirkirby/unifi-mcp** · [fix(core): connect to Protect when a device reports a malformed anonymousDeviceId](https://github.com/sirkirby/unifi-mcp/pull/1324)
-- 2026-12-20 · **workadventure/workadventure** · [fix(play): don't keep the megaphone role of an area left before its space is joined](https://github.com/workadventure/workadventure/pull/7278)
-- 2026-12-20 · **LearningCircuit/local-deep-research** · [ci: stop the standalone SBOM workflow from uploading release assets](https://github.com/LearningCircuit/local-deep-research/pull/11407)
+- 2026-12-23 · **study8677/awesome-architecture** · [fix(search): don't open a result while Enter confirms IME text](https://github.com/study8677/awesome-architecture/pull/76)
+- 2026-12-22 · **repowise-dev/repowise** · [fix(calls): let the receiver pick a Kotlin extension declared in several files](https://github.com/repowise-dev/repowise/pull/7870)
+- 2026-12-22 · **econ-ark/HARK** · [Draw MarkovProcess's iid transitions with one call to the RNG](https://github.com/econ-ark/HARK/pull/1950)
 <!-- latest:end -->
 
 To talk about a project, [open an issue](https://github.com/dodoshell/dodoshell/issues/new).
