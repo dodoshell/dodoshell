@@ -109,3 +109,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [FPGA-Research/FABulous#1317](https://github.com/FPGA-Research/FABulous/pull/1317): the generated top wrapper no longer connects a user clock port that the FPGA fabric does not have
 - [FPGA-Research/FABulous#1318](https://github.com/FPGA-Research/FABulous/pull/1318): the top wrapper configures the border rows whenever the bitstream includes them, so the configuration loads correctly
 - [lfnovo/esperanto#479](https://github.com/lfnovo/esperanto/pull/479): the provider tables in the docs match the code again, with a test that keeps them in sync
+- [lfnovo/esperanto#480](https://github.com/lfnovo/esperanto/pull/480): the examples in the docs work when copied, with a test that runs every import they show
