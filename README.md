@@ -100,8 +100,8 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [LearningCircuit/local-deep-research#11407](https://github.com/LearningCircuit/local-deep-research/pull/11407): the SBOM workflow no longer stops on published releases trying to upload release assets (merged)
 - [unicef/adt-studio#1392](https://github.com/unicef/adt-studio/pull/1392): each Speech review chip names its output, so audio and word timings no longer both read "Needs review"
 - [apache/maven-surefire#3689](https://github.com/apache/maven-surefire/pull/3689): tests running on an older JDK than Maven resolve the module path for their own Java version, so multi-release dependencies stay on it
-- [econ-ark/HARK#1950](https://github.com/econ-ark/HARK/pull/1950): `MarkovProcess` draws all agents' next states in one batch, about 30 times faster, with the same random numbers as before
+- [econ-ark/HARK#1950](https://github.com/econ-ark/HARK/pull/1950): `MarkovProcess` draws all agents' next states in one batch, about 30 times faster, with the same random numbers as before (merged)
 - [kubevela/kubevela#8093](https://github.com/kubevela/kubevela/pull/8093): the last-applied size check counts the timestamp as written, so objects just under the annotation limit keep their record
-- [repowise-dev/repowise#7870](https://github.com/repowise-dev/repowise/pull/7870): a Kotlin import of a name declared in several files lets the receiver pick the right extension, so the call gets its edge
-- [neilotoole/sq#2111](https://github.com/neilotoole/sq/pull/2111): a percent-escaped Databricks host keeps its escaping when sq rewrites the location, so reading it back gives the same host
+- [repowise-dev/repowise#7870](https://github.com/repowise-dev/repowise/pull/7870): a Kotlin import of a name declared in several files lets the receiver pick the right extension, so the call gets its edge (merged)
+- [neilotoole/sq#2111](https://github.com/neilotoole/sq/pull/2111): a percent-escaped Databricks host keeps its escaping when sq rewrites the location, so reading it back gives the same host (merged)
 - [study8677/awesome-architecture#76](https://github.com/study8677/awesome-architecture/pull/76): the site search no longer opens a result on the Enter that confirms Chinese IME text
