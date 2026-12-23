@@ -104,7 +104,7 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [kubevela/kubevela#8093](https://github.com/kubevela/kubevela/pull/8093): the last-applied size check counts the timestamp as written, so objects just under the annotation limit keep their record
 - [repowise-dev/repowise#7870](https://github.com/repowise-dev/repowise/pull/7870): a Kotlin import of a name declared in several files lets the receiver pick the right extension, so the call gets its edge (merged)
 - [neilotoole/sq#2111](https://github.com/neilotoole/sq/pull/2111): a percent-escaped Databricks host keeps its escaping when sq rewrites the location, so reading it back gives the same host (merged)
-- [study8677/awesome-architecture#76](https://github.com/study8677/awesome-architecture/pull/76): the site search no longer opens a result on the Enter that confirms Chinese IME text
+- [study8677/awesome-architecture#76](https://github.com/study8677/awesome-architecture/pull/76): the site search no longer opens a result on the Enter that confirms Chinese IME text (merged)
 - [LearningCircuit/local-deep-research#11611](https://github.com/LearningCircuit/local-deep-research/pull/11611): attachment previews keep the uploaded files open until the worker has read them, even after a disconnect
 - [FPGA-Research/FABulous#1317](https://github.com/FPGA-Research/FABulous/pull/1317): the generated top wrapper no longer connects a user clock port that the FPGA fabric does not have
 - [FPGA-Research/FABulous#1318](https://github.com/FPGA-Research/FABulous/pull/1318): the top wrapper configures the border rows whenever the bitstream includes them, so the configuration loads correctly
