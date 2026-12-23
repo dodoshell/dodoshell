@@ -106,3 +106,4 @@ Full-stack developer working mostly with Java, TypeScript and Python. I build pr
 - [neilotoole/sq#2111](https://github.com/neilotoole/sq/pull/2111): a percent-escaped Databricks host keeps its escaping when sq rewrites the location, so reading it back gives the same host (merged)
 - [study8677/awesome-architecture#76](https://github.com/study8677/awesome-architecture/pull/76): the site search no longer opens a result on the Enter that confirms Chinese IME text
 - [LearningCircuit/local-deep-research#11611](https://github.com/LearningCircuit/local-deep-research/pull/11611): attachment previews keep the uploaded files open until the worker has read them, even after a disconnect
+- [FPGA-Research/FABulous#1317](https://github.com/FPGA-Research/FABulous/pull/1317): the generated top wrapper no longer connects a user clock port that the FPGA fabric does not have
