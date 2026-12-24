@@ -1,6 +1,6 @@
 I fix the bugs that are hard to see, in code I didn't write.
 
-<!-- stats:start -->**71** pull requests merged in **31** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
+<!-- stats:start -->**74** pull requests merged in **33** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
 
 **Apache Maven.** In a multi-module build, a dependency whose version came from an imported BOM sometimes lost the record of where that version was declared, depending on which folder the build started from. A build extension imported the same BOM first, without location tracking, and Maven cached that copy for the whole session. Builds that track locations now get a cache entry of their own. [#13988](https://github.com/apache/maven/pull/13988)
 
@@ -12,9 +12,9 @@ I also build products end to end: [Poltrona](https://poltrona.app), salon bookin
 
 #### Latest merged
 <!-- latest:start -->
-- 2026-12-23 · **study8677/awesome-architecture** · [fix(search): don't open a result while Enter confirms IME text](https://github.com/study8677/awesome-architecture/pull/76)
-- 2026-12-22 · **repowise-dev/repowise** · [fix(calls): let the receiver pick a Kotlin extension declared in several files](https://github.com/repowise-dev/repowise/pull/7870)
-- 2026-12-22 · **econ-ark/HARK** · [Draw MarkovProcess's iid transitions with one call to the RNG](https://github.com/econ-ark/HARK/pull/1950)
+- 2026-12-23 · **kubevela/kubevela** · [Fix(apply): count the last-applied time as written in the size check](https://github.com/kubevela/kubevela/pull/8093)
+- 2026-12-23 · **unovue/reka-ui** · [fix(DateRangePicker): keep the month of the picked end date in view](https://github.com/unovue/reka-ui/pull/3652)
+- 2026-12-23 · **eXist-db/exist** · [[bugfix] Make a simple map in a predicate select its context nodes](https://github.com/eXist-db/exist/pull/7193)
 <!-- latest:end -->
 
 To talk about a project, [open an issue](https://github.com/dodoshell/dodoshell/issues/new).
