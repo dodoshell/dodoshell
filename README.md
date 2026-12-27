@@ -1,6 +1,6 @@
 I fix the bugs that are hard to see, in code I didn't write.
 
-<!-- stats:start -->**79** pull requests merged in **35** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
+<!-- stats:start -->**85** pull requests merged in **39** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
 
 **Apache Maven.** In a multi-module build, a dependency whose version came from an imported BOM sometimes lost the record of where that version was declared, depending on which folder the build started from. A build extension imported the same BOM first, without location tracking, and Maven cached that copy for the whole session. Builds that track locations now get a cache entry of their own. [#13988](https://github.com/apache/maven/pull/13988)
 
@@ -12,9 +12,9 @@ I also build products end to end: [Poltrona](https://poltrona.app), salon bookin
 
 #### Latest merged
 <!-- latest:start -->
-- 2026-12-25 · **lfnovo/esperanto** · [docs: align provider matrices with the registry](https://github.com/lfnovo/esperanto/pull/479)
-- 2026-12-25 · **lfnovo/esperanto** · [docs: make examples match the code](https://github.com/lfnovo/esperanto/pull/480)
-- 2026-12-25 · **DresdenGman/EPSILON-trading-simulator** · [fix(cli): reject unknown options, missing values and extra files](https://github.com/DresdenGman/EPSILON-trading-simulator/pull/61)
+- 2026-12-27 · **gptme/gptme** · [fix(cli): a resumed conversation uses its own workspace's gptme.toml](https://github.com/gptme/gptme/pull/7448)
+- 2026-12-27 · **mucommander/mucommander** · [fix #1527: don't block when opening a named pipe for reading](https://github.com/mucommander/mucommander/pull/1559)
+- 2026-12-27 · **gptme/gptme** · [fix(cli): GPTME_MODEL no longer replaces a resumed conversation's saved model](https://github.com/gptme/gptme/pull/7446)
 <!-- latest:end -->
 
 To talk about a project, [open an issue](https://github.com/dodoshell/dodoshell/issues/new).
