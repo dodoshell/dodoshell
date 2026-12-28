@@ -1,6 +1,6 @@
 I fix the bugs that are hard to see, in code I didn't write.
 
-<!-- stats:start -->**85** pull requests merged in **39** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
+<!-- stats:start -->**90** pull requests merged in **41** open source projects<!-- stats:end -->, in Java, Python and TypeScript. Three of them:
 
 **Apache Maven.** In a multi-module build, a dependency whose version came from an imported BOM sometimes lost the record of where that version was declared, depending on which folder the build started from. A build extension imported the same BOM first, without location tracking, and Maven cached that copy for the whole session. Builds that track locations now get a cache entry of their own. [#13988](https://github.com/apache/maven/pull/13988)
 
@@ -12,9 +12,9 @@ I also build products end to end: [Poltrona](https://poltrona.app), salon bookin
 
 #### Latest merged
 <!-- latest:start -->
-- 2026-12-27 · **gptme/gptme** · [fix(cli): a resumed conversation uses its own workspace's gptme.toml](https://github.com/gptme/gptme/pull/7448)
-- 2026-12-27 · **mucommander/mucommander** · [fix #1527: don't block when opening a named pipe for reading](https://github.com/mucommander/mucommander/pull/1559)
-- 2026-12-27 · **gptme/gptme** · [fix(cli): GPTME_MODEL no longer replaces a resumed conversation's saved model](https://github.com/gptme/gptme/pull/7446)
+- 2026-12-28 · **sepinf-inc/IPED** · [Close the standard input of external tools after sending the file (#3340)](https://github.com/sepinf-inc/IPED/pull/3348)
+- 2026-12-28 · **DSheirer/sdrtrunk** · [#3021 Web server Aliases tab uses Category instead of Group](https://github.com/DSheirer/sdrtrunk/pull/3033)
+- 2026-12-28 · **DSheirer/sdrtrunk** · [#3020 NXDN channel editor loads and saves the talker alias encoding](https://github.com/DSheirer/sdrtrunk/pull/3025)
 <!-- latest:end -->
 
 To talk about a project, [open an issue](https://github.com/dodoshell/dodoshell/issues/new).
